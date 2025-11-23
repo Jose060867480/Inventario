@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="8dp"
+    android:background="#FFF3F3">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNombreProducto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Producto"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#B00020" />
+
+        <TextView
+            android:id="@+id/tvCodigoProducto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Código: 0000"
+            android:textSize="14sp"
+            android:textColor="#8A0000" />
+
+        <TextView
+            android:id="@+id/tvCategoriaProducto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Categoría: ejemplo"
+            android:textSize="14sp"
+            android:textColor="#8A0000" />
+
+        <TextView
+            android:id="@+id/tvPrecioProducto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="S/ 0.00"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#C21807" />
+
+        <TextView
+            android:id="@+id/tvCantidadProducto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cantidad: 0"
+            android:textSize="14sp"
+            android:textColor="#8A0000" />
+
+        <TextView
+            android:id="@+id/tvEstadoProducto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pendiente"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFA500"
+            android:paddingTop="4dp" />
+
+        <!-- 🔹 Botón Ver más (sin funcionalidad por ahora) -->
+        <Button
+            android:id="@+id/btnVerMas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ver más"
+            android:textSize="14sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#B00020"
+            android:layout_marginTop="6dp"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp" />
+        <Button
+            android:id="@+id/btnReenviar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reenviar correo"
+            android:textSize="14sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FFA500"
+            android:layout_marginTop="4dp"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:visibility="visible" /> <!-- Oculto por defecto -->
+
+
+
+    </LinearLayout>
+
+</LinearLayout>
+

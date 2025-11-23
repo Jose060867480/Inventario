@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp">
+
+    <!-- Contenedor principal horizontal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp">
+
+        <!-- Columna con los textos -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Nombre completo -->
+            <TextView
+                android:id="@+id/tvNombreAlmacenero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre completo"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#000000" />
+
+            <!-- Número -->
+            <TextView
+                android:id="@+id/tvNumeroAlmacenero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📞 Número: 987654321"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_marginTop="4dp"/>
+
+            <!-- Correo -->
+            <TextView
+                android:id="@+id/tvCorreoAlmacenero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✉️ Correo: ejemplo@gmail.com"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_marginTop="4dp"/>
+
+            <!-- DNI -->
+            <TextView
+                android:id="@+id/tvDniAlmacenero"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🆔 DNI: 12345678"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Botón a la derecha (AGREGADO) -->
+        <ImageButton
+            android:id="@+id/btnContactarAlmacen"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_menu_send"
+            android:contentDescription="Contactar"
+            app:tint="@color/Morado"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

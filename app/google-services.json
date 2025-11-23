@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "132328094297",
+    "project_id": "proyecto-bpm-3a504",
+    "storage_bucket": "proyecto-bpm-3a504.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132328094297:android:943f316871cd7393664f48",
+        "android_client_info": {
+          "package_name": "com.example.inventario"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTa-FvofxVNKfJ5P_wxKBZNf1DHi5QI2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

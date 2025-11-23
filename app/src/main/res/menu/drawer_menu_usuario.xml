@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_ver_inventario"
+        android:title="📦 Ver inventario" />
+    <item
+        android:id="@+id/nav_alertas_usuario"
+        android:title="🔔 Mis alertas" />
+    <item
+        android:id="@+id/nav_perfil"
+        android:title="👤 Mi perfil" />
+</menu>

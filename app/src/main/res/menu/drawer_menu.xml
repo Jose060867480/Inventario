@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inventario"
+        android:title="📦 Inventario" />
+    <item
+        android:id="@+id/nav_codigos_qr"
+        android:title="📱 Códigos QR" />
+    <item
+        android:id="@+id/nav_almaceneros"
+        android:title="👷 Lista almaceneros" />
+
+    <item
+        android:id="@+id/nav_estadisticas"
+        android:title="📈 Productos más vendidos" />
+
+    <item
+        android:id="@+id/nav_danados"
+        android:title="💥 Productos dañados" />
+
+    <item
+        android:id="@+id/nav_control_respuestas"
+        android:title="📊 Control de Respuestas" />
+
+
+
+
+    <!-- Nuevo item -->
+</menu>

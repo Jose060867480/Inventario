@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/white"
+        android:padding="20dp"
+        android:elevation="3dp"
+        android:layout_marginBottom="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:backgroundTint="#FFFFFF"
+        android:clipToOutline="true">
+
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre del producto"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222"
+            android:gravity="center"
+            android:paddingBottom="10dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:id="@+id/tvCodigo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Código: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/tvDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descripción: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/tvCategoria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Categoría: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/tvProveedor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Proveedor: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/tvPrecio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Precio: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/tvCantidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cantidad dañada: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/tvMotivo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Motivo: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="5dp" />
+
+        <TextView
+            android:id="@+id/tvFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fecha de registro: ---"
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="15dp" />
+
+        <TextView
+            android:id="@+id/tvEstadoActual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estado actual: ---"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#000"
+            android:paddingBottom="5dp"
+            android:gravity="center_horizontal"
+            android:paddingTop="10dp" />
+
+        <Spinner
+            android:id="@+id/spinnerEstado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:spinnerMode="dropdown"
+            android:backgroundTint="#03A9F4" />
+
+
+        <Button
+            android:id="@+id/btnGuardarCambios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar cambios"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#03A9F4"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"
+            android:elevation="4dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Ruta que usabas para productos dañados -->
+    <external-path
+        name="external_files_danados"
+        path="." />
+
+    <!-- Ruta nueva para los contratos PDF -->
+    <external-files-path
+        name="external_files_contratos"
+        path="." />
+
+</paths>

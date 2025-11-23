@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/white">
+
+    <!-- Nombre de la empresa -->
+    <TextView
+        android:id="@+id/tvCompanyName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MABA CYR"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/Azul"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Subtítulo -->
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Iniciar sesión como:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/textPrimary"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Botón Administrador -->
+    <Button
+        android:id="@+id/btnAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Administrador"
+        android:backgroundTint="@color/Azul"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp" />
+
+    <!-- Botón Cliente -->
+    <Button
+        android:id="@+id/btnClient"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Almacenero"
+        android:backgroundTint="@color/Verde"
+        android:textColor="@color/white"
+        android:padding="12dp" />
+
+</LinearLayout>

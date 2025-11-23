@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@color/Azul"
+    android:layout_marginBottom="6dp">
+
+    <TextView android:id="@+id/tvCodigo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold"/>
+    <TextView android:id="@+id/tvNombre" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvCantidad" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvMes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvAnio" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvProveedor" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+</LinearLayout>

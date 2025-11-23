@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Inventario">
+        <activity
+            android:name=".GraficoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReporteSemanalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BackupProductosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".graficos_mas_vendidos"
+            android:exported="false" />
+        <activity
+            android:name=".tabla_mas_vendidos"
+            android:exported="false" />
+        <activity android:name=".productos_mas_vendidos" />
+        <activity android:name=".ScannerQRdanados" />
+        <activity
+            android:name=".productos_danados"
+            android:exported="false" />
+        <activity
+            android:name=".Almacenero"
+            android:exported="false" />
+        <activity
+            android:name=".lista_almaceneros"
+            android:exported="false" />
+        <activity
+            android:name=".detalle_producto_cliente"
+            android:exported="false" />
+        <activity
+            android:name=".listado_qr"
+            android:exported="false" />
+        <activity
+            android:name=".detalle_producto"
+            android:exported="false" />
+        <activity
+            android:name=".registrar_cliente"
+            android:exported="false" />
+        <activity
+            android:name=".CustomScannerActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/CustomScannerTheme" />
+        <activity
+            android:name=".Agregar_producto"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.github.mikephil.charting.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <activity
+            android:name=".menu_cliente"
+            android:exported="false" />
+        <activity
+            android:name=".menu_admin"
+            android:exported="false"
+            android:label="" />
+        <activity
+            android:name=".login_cliente"
+            android:exported="false" />
+        <activity
+            android:name=".login_admin"
+            android:exported="false" />
+        <activity
+            android:name=".Seleccion_usuario"
+            android:exported="false" />
+        <activity
+            android:name=".DetalleProductoDanado"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

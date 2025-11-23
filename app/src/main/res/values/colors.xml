@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Paleta principal -->
+    <color name="Azul">#2D9CDB</color>    <!-- Azul -->
+    <color name="Azul_oscuro">#227FB0</color>
+    <color name="Verde">#27AE60</color>  <!-- Verde -->
+    <color name="Rojo">#EB5757</color>
+    <color name="Morado">#673AB7</color>   <!-- Rojo alerta -->
+
+    <!-- Neutros -->
+    <color name="colorBackground">#F9FAFB</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="textPrimary">#333333</color>
+    <color name="textSecondary">#828282</color>
+    <color name="border">#E0E0E0</color>
+</resources>
